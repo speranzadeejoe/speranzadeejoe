@@ -1,7 +1,7 @@
 # 👋 Hi there, I'm **Speranza Deejoe**!
 
 🎓 **Aspiring Data Scientist | Machine Learning Enthusiast | AI Innovator**  
-📍 Adelaide, Australia | 🌐 [LinkedIn](https://www.linkedin.com/in/speranza-deejoe-a6b467222/) | 💻 [GitHub](https://github.com/speranzadeejoe) | 📧 [speranzadeejoemini@gmail.com](mailto:speranzadeejoemini@gmail.com)
+📍 Adelaide, Australia | 🌐 [LinkedIn](https://www.linkedin.com/in/speranza-deejoe-a6b467222/) | 💻 [GitHub](https://github.com/speranzadeejoe) | 📧 [work.speranzadeejoe@gmail.com](mailto:work.speranzadeejoe@gmail.com)
 
 ---
 
@@ -28,18 +28,21 @@ Beyond technical skills, I prioritize effective communication, teamwork, and con
 
 ------
 
-## 💼 Professional Experience  
-- **Tech Advisor & Trainer** @ Zenanvibe *(Dec 2024 – July 2025)*  
+## 💼 Professional Experience
+- **Web Developer** @ Saroniroy Foundations, Sydney, Australia *(April 2026 – Present)*  
+- **Project Volunteer** @ Adelaide University, Adelaide, Australia *(June 2026 – Present)*  
+- **AI APP DEVELOPER** @ GO-Micro AI, Adelaide, Australia *(May 2026 – Sept 202)*   
+- **Tech Advisor & Trainer** @ Zenanvibe, Chennai, India *(Dec 2024 – July 2025)*  
   Conducting workshops on IT trends and delivering guest lectures.  
-- **Research Intern** @ CLRI, Chennai *(Sep 2024 – Dec 2024)*  
+- **Research Intern** @ CLRI, Chennai, India *(Sep 2024 – Dec 2024)*  
   Worked on optimizing supply chain processes using ML.  
-- **Research Intern** @ NIT Tiruchirapalli *(Apr 2024 – Sep 2024)*  
+- **Research Intern** @ NIT Tiruchirapalli, India *(Apr 2024 – Sep 2024)*  
   Developed graph-based models for insider threat detection.  
-- **Intern - SQL Backend** @ GAVS Technologies *(Aug 2024 – Sep 2024)*  
+- **Intern - SQL Backend** @ GAVS Technologies, Chennai, India *(Aug 2024 – Sep 2024)*  
   Enhanced SQL database management in CINQCARE projects.  
-- **Software Development Intern** @ Archimedis Digital *(Dec 2023 – Jan 2024)*  
+- **Software Development Intern** @ Archimedis Digital, Chennai, India *(Dec 2023 – Jan 2024)*  
   Built a GEN-AI chatbot with NLP capabilities.  
-- **Data Science Intern** @ Code Clause *(Aug 2023 – Sep 2023)*  
+- **Data Science Intern** @ Code Clause, Chennai, India *(Aug 2023 – Sep 2023)*  
   Analyzed loan prediction datasets for improved model accuracy.  
 
 ---
@@ -63,6 +66,8 @@ Beyond technical skills, I prioritize effective communication, teamwork, and con
 ---
 
 ## 🎯 Extra-Curricular Activities  
+- Attending Women in stem careers Workshop.
+- Academic Student representative @ Adelaide university.
 - 🗣️ Volunteered at cultural events at SRM University.  
 - 🎨 Bharatanatyam dancer with multiple stage performances.  
 - 🏊‍♂️ Competed in CBSE Nationals and district-level swimming.  
@@ -72,10 +77,10 @@ Beyond technical skills, I prioritize effective communication, teamwork, and con
 ---
 
 ## 📬 Let’s Connect!  
-📧 **Email:** [speranzadeejoemini@gmail.com](mailto:speranzadeejoe@gmail.com)  
+📧 **Email:** [work.speranzadeejoe@gmail.com](mailto:work.speranzadeejoe@gmail.com)  
 💻 **GitHub:** [github.com/speranzadeejoe](https://github.com/speranzadeejoe)  
 🌐 **LinkedIn:** [linkedin.com/in/speranza-deejoe-a6b467222/](https://www.linkedin.com/in/speranza-deejoe-a6b467222/)  
-🌟 **Portfolio:** [speranzadeejoe.github.io/My-Personal-Portfolio/portfolio1.html](https://speranzadeejoe.github.io/My-Personal-Portfolio/portfolio1.html)  
+🌟 **Portfolio:** [https://speranza-vision-lab.lovable.app](https://speranza-vision-lab.lovable.app)  
 
 
 ### 📊 GitHub Stats
