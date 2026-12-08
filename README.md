@@ -30,8 +30,8 @@ Beyond technical skills, I prioritize effective communication, teamwork, and con
 
 ## 💼 Professional Experience
 - **Web Developer** @ Saroniroy Foundations, Sydney, Australia *(April 2026 – Present)*  
-- **Project Volunteer** @ Adelaide University, Adelaide, Australia *(June 2026 – Present)*  
-- **AI APP DEVELOPER** @ GO-Micro AI, Adelaide, Australia *(May 2026 – Sept 202)*   
+- **Project Volunteer** @ Adelaide University, Adelaide, Australia *(June 2026 – Sept 2026)*  
+- **AI APP DEVELOPER** @ GO-Micro AI, Adelaide, Australia *(May 2026 – Sept 2026)*   
 - **Tech Advisor & Trainer** @ Zenanvibe, Chennai, India *(Dec 2024 – July 2025)*  
   Conducting workshops on IT trends and delivering guest lectures.  
 - **Research Intern** @ CLRI, Chennai, India *(Sep 2024 – Dec 2024)*  
